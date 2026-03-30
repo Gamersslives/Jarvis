@@ -1,0 +1,18 @@
+{
+    "api_key": "sk-8f4716eea63644dd8a2045677865032d",
+    "host": "0.0.0.0",
+    "port": 5000,
+    "debug": false,
+    "voice_language": "ru",
+    "max_modifications_per_session": 10,
+    "auto_backup": true,
+    "test_before_modify": true,
+    "confirm_critical_changes": true,
+    "version_history_limit": 100,
+    "allowed_modification_types": [
+        "add_function",
+        "modify_function",
+        "fix_bug",
+        "optimize_code"
+    ]
+}
